@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study I — 9x8 checkerboard/performance-based (13 healthy subjects)",
-  "description": "This dataset is a BIDS-formatted derivative of Study I of the bigP3BCI collection, which contains EEG recordings from 13 healthy participants using a P300-based speller with a 9x8 checkerboard character grid and a performance-based paradigm. EEG was recorded from 16 channels at 256 Hz, with target and non-target stimulus events annotated using HED. The data support machine-learning benchmarking of P300 brain-computer interface classification with calibration-then-test evaluation.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 16 channels in a standard 10-20 montage at 256 Hz, with a 60 Hz line frequency. Participants performed a visual P300 speller task in a laboratory setting with online feedback. Events were labeled Target or NonTarget, with a trial interval of 0-1.0 s.",
+  "description": "EEG recordings from 13 healthy participants in Study I of the BigP3BCI collection, which used a 9x8 checkerboard character grid in a performance-based P300 speller paradigm. Data were acquired with a 16-channel g.USBamp system at 256 Hz, with target and non-target visual stimulus events annotated with HED tags. This BIDS derivative was generated with MOABB from the PhysioNet bigP3BCI release.",
+  "methods_description": "16-channel EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz using a standard 10-20 montage in a laboratory setting. Participants performed a P300 speller task with a 9x8 character grid and online feedback, with a calibration-then-test design. Epochs span 0 to 1.0 s after stimulus onset, labeled Target or NonTarget.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,6 +30,7 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -84,8 +85,9 @@
     ".jsonl",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "d94303c08dfc4cd43c621664444d4c897b71f818ef877ff95a17be175ee2b195"
+  "source_hash": "f2338183203a392cb9181ec9cc68b83182df5c03346c9f59fa97cbec1629a799"
 }
