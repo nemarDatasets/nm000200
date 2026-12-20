@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study I — 9x8 checkerboard/performance-based (13 healthy subjects)",
-  "description": "EEG recordings from 13 healthy participants in Study I of the BigP3BCI collection, which used a 9x8 checkerboard character grid in a performance-based P300 speller paradigm. Data were acquired with a 16-channel g.USBamp system at 256 Hz, with target and non-target visual stimulus events annotated with HED tags. This BIDS derivative was generated with MOABB from the PhysioNet bigP3BCI release.",
-  "methods_description": "16-channel EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz using a standard 10-20 montage in a laboratory setting. Participants performed a P300 speller task with a 9x8 character grid and online feedback, with a calibration-then-test design. Epochs span 0 to 1.0 s after stimulus onset, labeled Target or NonTarget.",
+  "description": "This dataset contains EEG recordings from 13 healthy participants in Study I of the BigP3BCI collection, which used a 9x8 checkerboard character grid in a performance-based P300 speller paradigm. Data were recorded with a 16-channel g.USBamp system at 256 Hz, with target and non-target visual stimulus events annotated using HED. It is a BIDS-formatted derivative of the PhysioNet bigP3BCI dataset, a large public P300 BCI resource.",
+  "methods_description": "EEG was recorded from 16 channels (standard 10-20 montage) with a g.USBamp amplifier (g.tec) at 256 Hz in a laboratory setting. Participants performed a P300 speller task with online feedback, using a calibration-then-test scheme. Events were labeled Target and NonTarget.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -76,18 +76,20 @@
     "eeg"
   ],
   "sizes": [
-    "1.56 GB (531 files)"
+    "1.97 GB (1061 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "f2338183203a392cb9181ec9cc68b83182df5c03346c9f59fa97cbec1629a799"
+  "source_hash": "3c29628ebd077101c7e314c5801c3834adef834347712e2ff58514f2e9f8708c"
 }
